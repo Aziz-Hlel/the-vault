@@ -2,7 +2,7 @@
 
 
 notes : 
-- continue watch from 05-13
+- continue watch from 05-14
 - you might wanna go back to 05-1 aws budget setup if he don't talk about it more later on and revisit the subject 
 
 
