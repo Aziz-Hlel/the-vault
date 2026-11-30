@@ -14,3 +14,5 @@
 - make it so like certification could have steps/chapters and each one could be either one session or expanded to more just so that the parent/student could track the progress and what each seance for 
 - i think you should focus on centers teaching kids some sort of stem subjects like it or robotics like the one your classmate is working in i forgot her name but the stupid one who sacrificed a year just to go cybersecurity or ai 
 - slight update : i think you the app you be building should focus more on center specialized with kids those will be more prone and incentivized to work with you since parents wants to be kept updated bout their child progress 
+- you can even make those "link-graph" like the ones of leet code or neetcode to lear a formation or certification roadmap
+- 
