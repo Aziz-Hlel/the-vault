@@ -3,6 +3,7 @@ tags:
   - ide/antigravity
   - tips-tricks
   - one-liners
+  - agents/skills
 ---
 
 ---
