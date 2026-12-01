@@ -2,10 +2,13 @@
 
 
 notes : 
-- continue watch from 05-14
+- continue watch from 06-08
 - you might wanna go back to 05-1 aws budget setup if he don't talk about it more later on and revisit the subject 
+- rewatch 05-14 no notes take off that course
 
-
+boring details chose to not document :
+- the idea of this section is brand new and only started implementing it after the first bullet point below 
+- 06-4 
 ## type of compute : 
 
 - IaaS (Infrastructure as Service) :
@@ -62,3 +65,8 @@ notes :
 
 - it's basically a terminal in the cloud of aws 
 
+
+
+### Aws Public IPv4 pricing:
+
+- AWS started charging for IPv4's in order to push people to migrate to v6, no matter if the Ip is dynamic or static, every Ip that's public facing and not private is costing around 3.65 a month
