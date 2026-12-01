@@ -11,3 +11,4 @@
 	- docker : fessummit
 	- envs : fessummit
 	- infiscal : fessummit
+	- monorepo tsconfigs : sanabor
