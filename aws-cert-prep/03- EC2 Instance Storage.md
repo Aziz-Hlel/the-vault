@@ -21,3 +21,16 @@
 	- Public AMI : AWS Provided
 	- Your own : you can create and maintain them
 	- AWS Marketplace : AMI someone else made
+
+## EC2 Image Builder
+
+- Used to automate , validate, maintain and test EC2 Amazon Machine Images (IAM)
+- Free service (only pay for the underlying resources like the EC2 instance running that you're creating the image from and a second to test that image post build for example) 
+
+## EC2 Instance Store 
+
+- EC2 Instance Store is ephemeral physical storage (typically NVMe SSDs or HDDs) physically attached directly to the host server running your virtual machine.
+- Better I/O performance than network drive like EBS
+- So when you need a high-performance hardware disk (hard drive), use EC2 Instance Store 
+- Storage will be lost if the instance attached to the drive was stopped or terminated or when experiencing an underlying Drive Failure
+- 
