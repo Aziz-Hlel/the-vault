@@ -12,3 +12,7 @@
 	- envs : fessummit
 	- infiscal : fessummit
 	- monorepo tsconfigs : sanabor
+	- socket : sanabor
+	- infiscal : sanabor
+	- media : sanabor
+	- 
