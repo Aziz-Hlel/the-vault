@@ -15,4 +15,5 @@
 	- socket : sanabor
 	- infiscal : sanabor
 	- media : sanabor
+	- cors : sanabor
 	- 
