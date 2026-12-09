@@ -8,3 +8,4 @@
 	- bac-schedule: 1200
 	- sanabor: 1300
 	- jschool: 1400
+	- schoolRanking: 1500
