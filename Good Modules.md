@@ -17,4 +17,22 @@
 	- infiscal : sanabor
 	- media : sanabor
 	- cors : sanabor
+	- cicd : sanabor with caveat like fix the API_PORT and SERVER_PORT it kinda look like duplicate , you need to get rid of one, and if i m not mistaken the ports get exposed to the local machine in the instance since i need those ports exposed in local to test the stage working, removed the need for github access key and replaced it with the cicd own temporarly one instead
+	- 
+
+
+
+
+
+
+
+--- 
+
+- Some erros in the base monorepo : 
+	- add crash-handler.ts file and import in at the top of the index , because bun doesnt print the cause of an error when it s uncaught
+	- cors change the '*' to true 
+	- ALLOWED_ORIGIN_PATTERNS zod schema 
+	- remove CORS_ORIGIN from the env if exists and the env schema
+	- new corsSchema, take it from sanabor
+	- cicd : sanabor with caveat like fix the API_PORT and SERVER_PORT it kinda look like duplicate , you need to get rid of one, and if i m not mistaken the ports get exposed to the local machine in the instance since i need those ports exposed in local to test the stage working
 	- 

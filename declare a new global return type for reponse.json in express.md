@@ -2,6 +2,7 @@
 
 
 
+-  // ! think them implemantion is wrong and the approach itself i kind of got rid off specially when using open apiand strong typing when i pass through defineRoute funtion like in sanabor prjt 
 
 - apparently you cannot override the default return type of response.json in express which is name ResBody which equate to any ik stupid
 - the second best thing is to declare new type, a function name success and fail if you want  , has a more typed and defined params , then add a middleware that adds those two functions based on the declared type, which they the one who returns a res.json , a bonus is you can an Eslint rule to forbid using the res.json, theses tips are in the conversation : https://claude.ai/chat/d01262d1-be77-4f60-872b-f58ce91654a8

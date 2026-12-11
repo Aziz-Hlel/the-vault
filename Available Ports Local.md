@@ -9,3 +9,16 @@
 	- sanabor: 1300
 	- jschool: 1400
 	- schoolRanking: 1500
+
+
+
+
+
+
+
+---
+
+
+- Tigana Instance : 
+	- fessumit : 1000/1001/1002
+	- sanabor : 2000/2001
