@@ -33,4 +33,22 @@
 - Better I/O performance than network drive like EBS
 - So when you need a high-performance hardware disk (hard drive), use EC2 Instance Store 
 - Storage will be lost if the instance attached to the drive was stopped or terminated or when experiencing an underlying Drive Failure
-- 
+
+## EC2 EFS (Elastic File System)
+
+- EFS is a managed NFS (Network file System) that can be mounted to multiple EC2 at once
+- EFS work with Linux EC2 instances in multi-AZ
+- It's pay per use, no capacity planning (pay per Gb) and expensive (3* gp2)
+- EFS-IA (Infrequent Access) :
+	- cost-optimized for files not accessed everyday
+	- Up to 92% lower cost compared to EFS Standard
+	- EFS-IA is enabled using a Lifecycle Policy that moves files to EFS-IA after a specified period of inactivity.
+- FSx :
+	- EC2 FSx is a managed 3rd-party file system, meaning a file system software built by companies or communities outside of AWS. AWS spins up, patches, backs up, and scales a popular 3rd-party file system inside AWS
+	- 2 of the most popular examples are AWS FSx for Windows File System and AWS FSx for Lustre  a fully managed Linux file system for high performance computing (HPC)
+	- Another cool feature these 3rd party solution gives you is that you can connect it to on-premises servers outside of AWS
+
+
+## Shared Responsibility Model For EC2 Storage
+
+![[Pasted image 20261213140645.png]]
