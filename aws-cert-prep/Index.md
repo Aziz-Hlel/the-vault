@@ -2,7 +2,8 @@
 
 
 notes : 
-- continue watch from 06-11
+- continue watch from 06-11 (this is apparently the indexing for the Cloud practionner not saa)
+- new indexing is 06-03
 - you might wanna go back to 05-1 aws budget setup if he don't talk about it more later on and revisit the subject 
 - rewatch 05-14 no notes take off that course
 
