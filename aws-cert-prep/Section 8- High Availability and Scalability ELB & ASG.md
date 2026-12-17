@@ -23,4 +23,4 @@
 
 - NLB is Layer 4 is allows forwarding TCP & UDP traffic to your instances
 - NLB are used for extreme performance TCP or UDP traffic
-- 
+- NLB has one static IP per AZ
