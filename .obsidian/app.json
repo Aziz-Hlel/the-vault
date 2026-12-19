@@ -1,5 +1,6 @@
 {
   "alwaysUpdateLinks": true,
   "newFileLocation": "folder",
-  "newFileFolderPath": "Raw Notes"
+  "newFileFolderPath": "Raw Notes",
+  "attachmentFolderPath": "./attachements"
 }
