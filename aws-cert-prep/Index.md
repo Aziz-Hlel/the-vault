@@ -3,7 +3,7 @@
 
 notes : 
 - continue watch from 06-13 (this is apparently the indexing for the Cloud practionner not saa)
-- new indexing is 52
+- new indexing is 91
 - pretty sure you fucked up EC2 instance Storage at the end please review those from course 63 onward
 - you might wanna go back to 05-1 aws budget setup if he don't talk about it more later on and revisit the subject 
 - rewatch 05-14 no notes take off that course
