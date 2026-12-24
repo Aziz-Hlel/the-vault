@@ -11,3 +11,4 @@
 - make a skills to be like a senior dev , a skill tha ll take what you ask analise it and stop you if you're going into a bad route, for example not usre if this true but i just asked claude to make the logger log the response body in the middleware and it turned out it's not quite eazy since res doesnt keep the res body , so i think it s for security reasons so claude make a workaround for tht but it's propably not recomended if express purposly chose to not show the body 
 - bcrypt vs argon, all the other good practices for password like spaces are allowed but not all password is spaces
 - naming conventions for types , variables, request payload type , response payload type , filenames 
+- Java Hipster (https://www.jhipster.tech/), an equivalant in js or something 
