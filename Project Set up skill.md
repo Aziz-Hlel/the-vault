@@ -7,13 +7,13 @@
 
 
 
-- folder strcutrue
+- folder structure :
 	- module.route.ts
 	- module.service.ts
-	- module.select.ts : All prisma `select`/`include` objects and their `GetPayload` types
 	- module.repo.ts 
+	- module.mapper.ts
+	- module.utils ( for pure helper functions )
+	- module.select.ts : All prisma `select`/`include` objects and their `GetPayload` types
 	- module.policy.ts : pure yes/no rules on data already loaded
 	- module.const.ts : fixed values shared across the module
 	- module-access.service.ts : checks if the user can access a resource: loads what it needs through the repo, asks the policy
-	- module.mapper.ts
-	- module.utils ( for pure helper functions )
