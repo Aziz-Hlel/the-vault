@@ -12,8 +12,14 @@
 	- module.service.ts
 	- module.repo.ts 
 	- module.mapper.ts
-	- module.utils ( for pure helper functions )
+	- module.utils : any other pure function
 	- module.select.ts : All prisma `select`/`include` objects and their `GetPayload` types
 	- module.policy.ts : pure yes/no rules on data already loaded
-	- module.const.ts : fixed values shared across the module
-	- module-access.service.ts : checks if the user can access a resource: loads what it needs through the repo, asks the policy
+	- module.const.ts : constants shared across the module
+	- module-access.service.ts : checks if the user can access a resource: loads what it needs, asks the policy
+
+
+
+
+- Never hardcode enum values as strings, always reference the enum member
+- Existing code may not follow these rules, but you should
